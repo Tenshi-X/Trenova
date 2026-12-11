@@ -462,6 +462,13 @@ export type TranslationKey =
   | 'lp_hero_cmd'
   | 'lp_hero_btn_start'
   | 'lp_hero_btn_how'
+  | 'lp_hero_intro'
+  | 'lp_hero_intro_desc'
+  | 'lp_demo_title'
+  | 'lp_demo_play'
+  | 'lp_demo_loading'
+  | 'lp_demo_retry'
+  | 'lp_demo_error'
   | 'lp_hero_stat1_label'
   | 'lp_hero_stat2_label'
   | 'lp_hero_stat3_label'
@@ -1123,7 +1130,14 @@ export const translations: Record<'en' | 'id', Record<TranslationKey, string>> =
     lp_hero_desc_bold2: 'structured ready-to-use output',
     lp_hero_cmd: 'trenova --analyze --mode=multi-tf',
     lp_hero_btn_start: 'START NOW',
-    lp_hero_btn_how: 'SEE HOW IT WORKS',
+    lp_hero_btn_how: 'See the demo',
+    lp_hero_intro: 'AI analysis for crypto markets',
+    lp_hero_intro_desc: 'Choose an asset and timeframe, then review entry zones, stop loss, and targets in one report.',
+    lp_demo_title: 'Smarter Trading Starts with Analysis',
+    lp_demo_play: 'Play the Trenova demo',
+    lp_demo_loading: 'Loading video…',
+    lp_demo_retry: 'Retry the Trenova demo',
+    lp_demo_error: 'The video could not load. Press play to try again.',
     lp_hero_stat1_label: 'Screenshot Slots',
     lp_hero_stat2_label: 'Powered Analysis',
     lp_hero_stat3_label: 'Output Generation',
@@ -1597,7 +1611,14 @@ export const translations: Record<'en' | 'id', Record<TranslationKey, string>> =
     lp_hero_desc_bold2: 'output terstruktur siap pakai',
     lp_hero_cmd: 'trenova --analyze --mode=multi-tf',
     lp_hero_btn_start: 'MULAI SEKARANG',
-    lp_hero_btn_how: 'LIHAT CARA KERJA',
+    lp_hero_btn_how: 'Lihat demo',
+    lp_hero_intro: 'Analisis AI untuk pasar kripto',
+    lp_hero_intro_desc: 'Pilih aset dan timeframe, lalu tinjau zona entry, stop loss, dan target dalam satu laporan.',
+    lp_demo_title: 'Trading Lebih Cerdas Dimulai dari Analisis',
+    lp_demo_play: 'Putar demo Trenova',
+    lp_demo_loading: 'Memuat video…',
+    lp_demo_retry: 'Coba putar demo Trenova lagi',
+    lp_demo_error: 'Video tidak bisa dimuat. Tekan tombol putar untuk mencoba lagi.',
     lp_hero_stat1_label: 'Screenshot Slots',
     lp_hero_stat2_label: 'Powered Analysis',
     lp_hero_stat3_label: 'Output Generation',
