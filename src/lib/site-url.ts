@@ -1,3 +1,5 @@
+export const PUBLIC_SITE_URL = 'https://www.trenova.my.id';
+
 export function getSiteUrl(): string {
   const configured = process.env.APP_BASE_URL || process.env.NEXT_PUBLIC_SITE_URL;
   if (configured) {
@@ -6,5 +8,5 @@ export function getSiteUrl(): string {
       return url.origin;
     }
   }
-  return 'https://trenova.my.id';
+  return PUBLIC_SITE_URL;
 }

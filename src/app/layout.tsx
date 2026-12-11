@@ -5,6 +5,7 @@ import AppShell from "@/components/AppShell";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { Toaster } from "sonner";
 import MetaPixel from "@/components/MetaPixel";
+import { PUBLIC_SITE_URL } from "@/lib/site-url";
 import "./globals.css";
 
 const jakarta = Plus_Jakarta_Sans({
@@ -19,7 +20,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://trenova.my.id"),
+  metadataBase: new URL(PUBLIC_SITE_URL),
   title: "Trenova - Trading Intelligence",
   description: "AI-powered trading trends and analysis. Discover the next big crypto moves before they happen with our advanced terminal.",
   keywords: [
@@ -35,11 +36,11 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Trenova - Trading Intelligence",
     description: "AI-powered trading trends and analysis. Discover the next big crypto moves before they happen with our advanced terminal.",
-    url: "https://trenova.my.id",
+    url: `${PUBLIC_SITE_URL}/`,
     siteName: "Trenova Intelligence",
     images: [
       {
-        url: "https://trenova.my.id/app-logo.png", // NOTE: Replace with a wider OG image if available (e.g. 1200x630)
+        url: "/app-logo.png", // NOTE: Replace with a wider OG image if available (e.g. 1200x630)
         width: 800,
         height: 600,
         alt: "Trenova Trading Intelligence Logo",
@@ -52,7 +53,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Trenova - Trading Intelligence",
     description: "AI-powered trading trends and analysis. Discover the next big crypto moves before they happen with our advanced terminal.",
-    images: ["https://trenova.my.id/app-logo.png"], // NOTE: Replace with a specific Twitter image if available
+    images: ["/app-logo.png"], // NOTE: Replace with a specific Twitter image if available
   },
   robots: {
     index: true,
