@@ -1,27 +1,6 @@
 import { MetadataRoute } from 'next';
+import { PUBLIC_SITE_URL } from '@/lib/site-url';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://www.trenova.my.id';
-
-  return [
-    {
-      url: `${baseUrl}/`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 1,
-    },
-    {
-      url: `${baseUrl}/sign-in`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/terminal`,
-      lastModified: new Date(),
-      changeFrequency: 'always',
-      priority: 0.9,
-    },
-    // Add more static or dynamic routes here as needed
-  ];
+  return [{ url: `${PUBLIC_SITE_URL}/` }];
 }
