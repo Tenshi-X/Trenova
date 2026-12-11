@@ -1,6 +1,7 @@
 'use client';
 
 import { useLanguage } from '@/context/LanguageContext';
+import { trenovaSocials } from '@/lib/trenova-socials';
 
 export default function TerminalCredibility() {
   const { t } = useLanguage();
@@ -29,7 +30,7 @@ export default function TerminalCredibility() {
                 <div className="text-lg font-bold text-white">{t('lp_cred_brand')}</div>
                 <div className="text-[13px] text-neon/70 tracking-[0.06em] mb-1">{t('lp_cred_brand_sub')}</div>
                 <div className="text-[12px] text-slate-600">
-                  {t('lp_cred_ig_label')} <a href="https://www.instagram.com/tradewithtrenovaterminal.ai?igsh=dDQ5ODM5cDFsdHIw" className="text-neon hover:underline" target="_blank" rel="noopener noreferrer">@tradewithtrenovaterminal.ai</a>
+                  {t('lp_cred_ig_label')} <a href={trenovaSocials.instagram.href} className="text-neon hover:underline" target="_blank" rel="noopener noreferrer">{trenovaSocials.instagram.handle}</a>
                 </div>
               </div>
             </div>
@@ -62,7 +63,7 @@ export default function TerminalCredibility() {
                 {t('lp_cred_quote')}
               </p>
               <div className="text-[12px] text-slate-600">
-                — <strong className="text-neon">@trenova.intelligence</strong> · {t('lp_cred_quote_author')}
+                — <strong className="text-neon">{trenovaSocials.instagram.handle}</strong> · {t('lp_cred_quote_author')}
               </div>
             </div>
           </div>

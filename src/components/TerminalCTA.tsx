@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
+import { trenovaSocials } from '@/lib/trenova-socials';
 
 export default function TerminalCTA() {
   const { t } = useLanguage();
@@ -29,7 +30,7 @@ export default function TerminalCTA() {
             {t('lp_cta_btn1')} <ArrowRight size={16} />
           </Link>
           <a
-            href="https://www.instagram.com/tradewithtrenovaterminal.ai?igsh=dDQ5ODM5cDFsdHIw"
+            href={trenovaSocials.instagram.href}
             target="_blank"
             rel="noopener noreferrer"
             className="px-7 py-4 bg-transparent border border-slate-700 text-slate-300 font-bold text-[14px] uppercase tracking-[0.1em] hover:border-neon hover:text-neon transition-all"

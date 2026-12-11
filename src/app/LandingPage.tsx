@@ -1,10 +1,11 @@
 'use client';
 
 import Link from 'next/link';
-import { Menu, X, Lock, CheckCircle2, ArrowRight, LogIn, MessageCircle } from 'lucide-react';
+import { Menu, X, Lock, CheckCircle2, ArrowRight, LogIn, Mail, MessageCircle } from 'lucide-react';
 import { useState, useEffect } from 'react';
 
 import { useLanguage } from '@/context/LanguageContext';
+import { trenovaSocials } from '@/lib/trenova-socials';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import MarqueeTicker from '@/components/MarqueeTicker';
 
@@ -45,7 +46,7 @@ export default function LandingPage() {
           </div>
 
           <div className="flex items-center gap-4 justify-end">
-            <a href="https://discord.gg/gGdkQypYWM" target="_blank" rel="noopener noreferrer" className="hidden md:block text-sm font-bold text-slate-400 hover:text-white transition-colors mr-2 font-mono">
+            <a href={trenovaSocials.discord.href} target="_blank" rel="noopener noreferrer" className="hidden md:block text-sm font-bold text-slate-400 hover:text-white transition-colors mr-2 font-mono">
               [{t('nav_mobile_community')}]
             </a>
 
@@ -80,7 +81,7 @@ export default function LandingPage() {
           <div className="fixed inset-0 top-[72px] z-40 bg-slate-950 border-t border-slate-800 p-6 md:hidden animate-in slide-in-from-top-4 fade-in duration-200">
             <div className="flex flex-col space-y-4 font-mono">
               <a
-                href="https://discord.gg/gGdkQypYWM"
+                href={trenovaSocials.discord.href}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-4 rounded bg-slate-900 border border-slate-800 text-lg font-bold text-slate-300 flex items-center justify-between"
@@ -316,19 +317,27 @@ export default function LandingPage() {
                 </div>
             </div>
 
-            {/* Telegram Contact CTA */}
+            {/* Contact CTA */}
             <div className="mt-16 text-center max-w-2xl mx-auto">
                <div className="p-8 bg-slate-50 dark:bg-slate-900/50 rounded-2xl border border-slate-200 dark:border-slate-800 flex flex-col items-center shadow-sm">
                   <h3 className="text-2xl font-bold text-foreground mb-3">{t('lp_contact_title')}</h3>
                   <p className="text-slate-500 dark:text-slate-400 mb-6 text-sm md:text-base">{t('lp_contact_desc')}</p>
-                  <a
-                     href="https://t.me/TRENOVATERMINAL"
-                     target="_blank"
-                     rel="noopener noreferrer"
-                     className="inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-neon hover:bg-neon-dark text-slate-950 rounded-xl font-bold transition-all shadow-lg active:scale-95"
-                  >
-                     <MessageCircle size={20} /> {t('lp_contact_btn')}
-                  </a>
+                  <div className="flex flex-wrap justify-center gap-3">
+                     <a
+                        href={trenovaSocials.telegram.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-neon hover:bg-neon-dark text-slate-950 rounded-xl font-bold transition-all shadow-lg active:scale-95"
+                     >
+                        <MessageCircle size={18} aria-hidden="true" /> Telegram
+                     </a>
+                     <a
+                        href={trenovaSocials.email.href}
+                        className="inline-flex items-center justify-center gap-2 px-5 py-3 border border-slate-300 dark:border-slate-700 hover:border-neon text-foreground rounded-xl font-bold transition-colors"
+                     >
+                        <Mail size={18} aria-hidden="true" /> Email
+                     </a>
+                  </div>
                </div>
             </div>
          </div>

@@ -289,7 +289,6 @@ export type TranslationKey =
   | 'lp_hero_middle'
   | 'lp_contact_title'
   | 'lp_contact_desc'
-  | 'lp_contact_btn'
   | 'lp_proof_pill'
   | 'lp_proof_desc'
   | 'auth_divider'
@@ -551,7 +550,7 @@ export type TranslationKey =
   | 'lp_cta_btn2'
   | 'lp_cta_note'
   | 'lp_footer_brand_desc'
-  | 'lp_footer_ig'
+  | 'lp_footer_socials'
   | 'lp_footer_platform'
   | 'lp_footer_features'
   | 'lp_footer_howit'
@@ -950,7 +949,6 @@ export const translations: Record<'en' | 'id', Record<TranslationKey, string>> =
     lp_hero_middle: ', in-depth technical analysis, and',
     lp_contact_title: 'Have Specific Questions?',
     lp_contact_desc: 'Ask about features, use cases, and guides directly with our team.',
-    lp_contact_btn: 'Contact Us',
     auth_divider: 'Or continue with',
     auth_register_btn: 'Register Now',
     auth_has_account: 'Already have an account?',
@@ -1228,7 +1226,7 @@ export const translations: Record<'en' | 'id', Record<TranslationKey, string>> =
     lp_cta_btn2: 'FOLLOW @TRENOVA.INTELLIGENCE',
     lp_cta_note: '7-day money-back guarantee · Instant access · No installation',
     lp_footer_brand_desc: 'Professional trading analysis platform for Indonesian futures traders. Built by traders, for traders.',
-    lp_footer_ig: 'IG: @trenova.intelligence',
+    lp_footer_socials: 'Socials & Contact',
     lp_footer_platform: 'Platform',
     lp_footer_features: 'Features',
     lp_footer_howit: 'How it Works',
@@ -1701,7 +1699,7 @@ export const translations: Record<'en' | 'id', Record<TranslationKey, string>> =
     lp_cta_btn2: 'FOLLOW @TRENOVA.INTELLIGENCE',
     lp_cta_note: 'Garansi 7 hari uang kembali · Akses instan · Tanpa instalasi',
     lp_footer_brand_desc: 'Platform analisa trading profesional untuk futures trader Indonesia. Dibangun oleh trader, untuk trader.',
-    lp_footer_ig: 'IG: @trenova.intelligence',
+    lp_footer_socials: 'Media Sosial & Kontak',
     lp_footer_platform: 'Platform',
     lp_footer_features: 'Fitur',
     lp_footer_howit: 'Cara Kerja',
@@ -1722,7 +1720,6 @@ export const translations: Record<'en' | 'id', Record<TranslationKey, string>> =
     lp_hero_middle: ', analisa teknikal mendalam, dan',
     lp_contact_title: 'Punya Pertanyaan Spesifik?',
     lp_contact_desc: 'Tanya-tanya terkait fitur dan panduan langsung dengan tim kami.',
-    lp_contact_btn: 'Hubungi Kami',
     auth_divider: 'Atau lanjutkan dengan',
     auth_register_btn: 'Daftar Sekarang',
     auth_has_account: 'Sudah punya akun?',
